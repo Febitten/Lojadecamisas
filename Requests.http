@@ -1,0 +1,605 @@
+### Listar categorias
+GET http://localhost:8080/categories
+Accept: application/json
+
+### Criar categoria pai - Ligas
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Ligas"
+}
+
+### Campeonato Brasileiro
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Campeonato Brasileiro",
+  "parent": {
+    "id": 1
+  }
+}
+
+### La Liga
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "La Liga",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Ligue 1
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Ligue 1",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Premier League
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Premier League",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Serie A
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Serie A",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Listar categorias
+GET http://localhost:8080/categories
+Accept: application/json
+
+### Atualizar categoria
+PUT http://localhost:8080/categories/6
+Content-Type: application/json
+
+{
+  "name": "Serie A Italiana",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Deletar categoria
+DELETE http://localhost:8080/categories/6
+
+### Tentar criar categoria duplicada no mesmo nível
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "La Liga",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Criar Serie A Italiana
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Serie A Italiana",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Criar Bundesliga
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Bundesliga",
+  "parent": {
+    "id": 1
+  }
+}
+
+### Criar Seleções
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Seleções"
+}
+
+### Santos
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Santos",
+  "parent": {
+    "id": 2
+  }
+}
+
+### Corinthians
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Corinthians",
+  "parent": {
+    "id": 2
+  }
+}
+
+### São Paulo
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "São Paulo",
+  "parent": {
+    "id": 2
+  }
+}
+
+### Palmeiras
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Palmeiras",
+  "parent": {
+    "id": 2
+  }
+}
+
+### Flamengo
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Flamengo",
+  "parent": {
+    "id": 2
+  }
+}
+
+### Tottenham
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Tottenham",
+  "parent": {
+    "id": 5
+  }
+}
+
+### Chelsea
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Chelsea",
+  "parent": {
+    "id": 5
+  }
+}
+
+### Everton
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Everton",
+  "parent": {
+    "id": 5
+  }
+}
+
+### Manchester City
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Manchester City",
+  "parent": {
+    "id": 5
+  }
+}
+
+### Arsenal
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Arsenal",
+  "parent": {
+    "id": 5
+  }
+}
+
+### Real Madrid
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Real Madrid",
+  "parent": {
+    "id": 3
+  }
+}
+
+### Valencia
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Valencia",
+  "parent": {
+    "id": 3
+  }
+}
+
+### Barcelona
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Barcelona",
+  "parent": {
+    "id": 3
+  }
+}
+
+### Villarreal
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Villarreal",
+  "parent": {
+    "id": 3
+  }
+}
+
+### PSG
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "PSG",
+  "parent": {
+    "id": 4
+  }
+}
+
+### Olympique Marseille
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Olympique Marseille",
+  "parent": {
+    "id": 4
+  }
+}
+
+### Lyon
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Lyon",
+  "parent": {
+    "id": 4
+  }
+}
+
+### Inter de Milão
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Inter de Milão",
+  "parent": {
+    "id": 7
+  }
+}
+
+### Milan
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Milan",
+  "parent": {
+    "id": 7
+  }
+}
+
+### Napoli
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Napoli",
+  "parent": {
+    "id": 7
+  }
+}
+
+### Lazio
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Lazio",
+  "parent": {
+    "id": 7
+  }
+}
+
+### Bayern
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Bayern",
+  "parent": {
+    "id": 8
+  }
+}
+
+### Borussia
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Borussia",
+  "parent": {
+    "id": 8
+  }
+}
+
+### Leipzig
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Leipzig",
+  "parent": {
+    "id": 8
+  }
+}
+
+### Brasil
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Brasil",
+  "parent": {
+    "id": 9
+  }
+}
+
+### Argentina
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Argentina",
+  "parent": {
+    "id": 9
+  }
+}
+
+### França
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "França",
+  "parent": {
+    "id": 9
+  }
+}
+
+### Espanha
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Espanha",
+  "parent": {
+    "id": 9
+  }
+}
+
+### Portugal
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Portugal",
+  "parent": {
+    "id": 9
+  }
+}
+
+### Alemanha
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Alemanha",
+  "parent": {
+    "id": 9
+  }
+}
+
+### Listar categorias
+GET http://localhost:8080/categories
+Accept: application/json
+
+### Criar produto
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "name": "Camisa Santos 2024",
+  "description": "Camisa oficial do Santos",
+  "sku": "SAN-2024-01",
+  "price": 199.90,
+  "costPrice": 120.00,
+  "stockQuantity": 10,
+  "active": true,
+  "category": {
+    "id": 10
+  }
+}
+
+### Buscar produto
+GET http://localhost:8080/products/1
+
+### Criar produto com estoque negativo
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "name": "Camisa Teste Estoque Negativo",
+  "description": "Teste",
+  "sku": "TESTE-NEG-01",
+  "price": 199.90,
+  "costPrice": 120.00,
+  "stockQuantity": -1,
+  "active": true,
+  "category": {
+    "id": 10
+  }
+}
+
+### Adicionar estoque
+POST http://localhost:8080/inventory/1/add?quantity=5&reason=Compra fornecedor
+
+### Remover estoque
+POST http://localhost:8080/inventory/1/remove?quantity=2&reason=Venda
+
+### Testar estoque insuficiente
+POST http://localhost:8080/inventory/1/remove?quantity=999&reason=Teste erro
+
+### Ajustar estoque
+POST http://localhost:8080/inventory/1/adjust?quantity=20&reason=Correcao
+
+### Histórico do produto
+GET http://localhost:8080/inventory/1
+
+### Criar pedido
+POST http://localhost:8080/orders?productId=1&quantity=2
+
+### Buscar pedido
+GET http://localhost:8080/orders/1
+
+### Buscar produto
+GET http://localhost:8080/products/1
+
+### Ver carrinho
+GET http://localhost:8080/cart
+
+### Adicionar item ao carrinho
+POST http://localhost:8080/cart/items?productId=1&quantity=2
+
+### Atualizar item
+PUT http://localhost:8080/cart/items/1?quantity=5
+
+### Remover item
+DELETE http://localhost:8080/cart/items/1
+
+### fazer checkout
+POST http://localhost:8080/orders
+
+
+### buscar pedido
+GET http://localhost:8080/orders/1
+
+### cancelar pedido
+POST http://localhost:8080/orders/1/cancel
+
+### Buscar pedido após cancelamento
+GET http://localhost:8080/orders/1
+
+### Criar promoção CLIENTE10
+POST http://localhost:8080/promotions
+Content-Type: application/json
+
+{
+  "name": "CLIENTE10",
+  "type": "PERCENTAGE",
+  "value": 10,
+  "validFrom": "2026-03-26T00:00:00",
+  "validUntil": "2026-12-31T23:59:59",
+  "usageLimit": 100,
+  "timesUsed": 0,
+  "active": true
+}
+
+### Listar promoções
+GET http://localhost:8080/promotions
+
+### Tentar adicionar produto sem estoque
+POST http://localhost:8080/cart/items?productId=1&quantity=1
+
+### Criar promoção LEVE3PAGUE2
+POST http://localhost:8080/promotions
+Content-Type: application/json
+
+{
+  "name": "LEVE3PAGUE2",
+  "type": "BUY_X_GET_Y",
+  "value": 0,
+  "buyQuantity": 3,
+  "payQuantity": 2,
+  "validFrom": "2026-03-26T00:00:00",
+  "validUntil": "2026-12-31T23:59:59",
+  "usageLimit": 100,
+  "timesUsed": 0,
+  "active": true
+}
+
+### Listar promoções
+GET http://localhost:8080/promotions
+
+### Recalcular carrinho atualizando item 7
+PUT http://localhost:8080/cart/items/7?quantity=2
+
+### Aplicar cupom CLIENTE10
+POST http://localhost:8080/coupons/apply?code=CLIENTE10
+
+### Ver carrinho
+GET http://localhost:8080/cart
+
+### Ver carrinho
+GET http://localhost:8080/cart
+
+### Criar review
+POST http://localhost:8080/reviews?orderId=1&productId=1&rating=5&comment=Produto excelente
+
+###
+POST http://localhost:8080/reviews?orderId=1&productId=1&rating=5&comment=Produto+excelente
+
